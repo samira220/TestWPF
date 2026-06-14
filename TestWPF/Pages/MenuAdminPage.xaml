@@ -6,9 +6,53 @@
       xmlns:local="clr-namespace:TestWPF.Pages"
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
-      Title="MenuAdminPage">
+      Title="MenuAdminPage"
+      Loaded="Page_Loaded"
+      Background="White">
 
     <Grid>
-        
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="60"></RowDefinition>
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal" Grid.Row="0" >
+            <Button Content="Назад" Margin="5" Width="60" Height="25"></Button>
+            <Button Content="Добавить" Margin="5" Width="70" Height="25"></Button>
+            <Button Content="Удалить" Margin="5" Width="60" Height="25"></Button>
+            <Button Content="Редактировать" Margin="5" Width="100" Height="25"></Button>
+        </StackPanel>
+        <ListView  x:Name="DataGrProduct" Grid.Row="1">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Border>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="130"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="100"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <Border Width="50" Grid.Column="0" BorderBrush="Black" BorderThickness="1" Margin="5">
+                                <TextBlock>ghbdtn</TextBlock>
+                                
+                            </Border>
+                            <Border  Width="100" Grid.Column="1" BorderBrush="Black" BorderThickness="1" Margin="5" Padding="5">
+                                <StackPanel Orientation="Vertical" >
+                                    <TextBlock Text="{Binding Name_pr}"></TextBlock>
+                                    <TextBlock Text="{Binding Articul, StringFormat='Артикул:{0}'}"></TextBlock>
+                                    <TextBlock Text="{Binding Discription, StringFormat='Описание: {0}'}"></TextBlock>
+                                    <TextBlock Text="{Binding Price, StringFormat='Цена: {0} руб.'}"></TextBlock>
+                                </StackPanel>
+                            </Border>
+                            <Border  Width="50" Grid.Column="2">
+                                <StackPanel>
+                                    <TextBlock Text="{Binding Discount}"></TextBlock>
+                                </StackPanel>
+                            </Border>
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
     </Grid>
 </Page>

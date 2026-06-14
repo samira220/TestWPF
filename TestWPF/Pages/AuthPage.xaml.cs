@@ -39,6 +39,10 @@ namespace TestWPF.Pages
                 {
                     NavigationService.Navigate(new MenuAdminPage());
                 }
+                else if (CurrentUser.ID_role == 4)
+                {
+                    NavigationService.Navigate(new MenuZakazchikPage());
+                }
             }
             else
             {

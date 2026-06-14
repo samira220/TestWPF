@@ -24,4 +24,6 @@ C:\Users\ПК\source\repos\TestWPF\TestWPF\obj\Debug\TestWPF.csproj.CoreCompileI
 C:\Users\ПК\source\repos\TestWPF\TestWPF\obj\Debug\TestWPF.csproj.Up2Date
 C:\Users\ПК\source\repos\TestWPF\TestWPF\obj\Debug\TestWPF.exe
 C:\Users\ПК\source\repos\TestWPF\TestWPF\obj\Debug\TestWPF.pdb
+C:\Users\ПК\source\repos\TestWPF\TestWPF\obj\Debug\Pages\MenuZakazchikPage.g.cs
+C:\Users\ПК\source\repos\TestWPF\TestWPF\obj\Debug\Pages\MenuZakazchikPage.baml
 C:\Users\ПК\source\repos\TestWPF\TestWPF\obj\Debug\TestWPF.exe.config
